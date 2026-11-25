@@ -85,6 +85,18 @@ if ($authed && isset($_GET['export'])) {
     foreach ($db->query('SELECT id, role, name, company, phone_e164, email, county, status, lead_score, next_action, next_action_due, first_seen, last_seen, submissions_count FROM jocate_contacts ORDER BY id') as $r) fputcsv($o, $r);
     exit;
 }
+// Mak-0 security status (uploaded by the local Mak-0 bot to ~/jocate-private/mak0, outside the web root).
+$mak0Dir = JOCATE_PRIVATE . '/mak0';
+$mak0Modes = ['Watch' => 2, 'Daily' => 96, 'Weekly' => 192, 'Update' => 50]; // hours before a mode counts as overdue
+if ($authed && isset($_GET['mak0report'])) {
+    $m = (string) $_GET['mak0report'];
+    $f = $mak0Dir . '/latest-' . $m . '.html';
+    if (!isset($mak0Modes[$m]) || !is_file($f)) { http_response_code(404); exit('Report not found'); }
+    header('Content-Type: text/html; charset=utf-8');
+    header("Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'");
+    readfile($f);
+    exit;
+}
 $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);
 ?><!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -121,6 +133,7 @@ $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <form method="post"><input type="hidden" name="csrf" value="<?= h(csrf()) ?>"><input type="hidden" name="action" value="etl"><button class="btn btn-ghost" type="submit">Process new submissions</button></form>
       <a class="btn btn-ghost" href="?export=1">Export CSV</a>
+      <a class="btn btn-ghost" href="?view=security">Security (Mak-0)</a>
       <a class="btn btn-ghost" href="?view=analytics">Website analytics</a>
       <a class="btn btn-ghost" href="?view=partners">Potential partners</a>
       <a class="btn btn-ghost" href="?view=estimates">Calculator estimates</a>
@@ -217,6 +230,59 @@ $flash = $_SESSION['flash'] ?? null; unset($_SESSION['flash']);
     </form>
   </div>
   <?php endforeach; ?>
+<?php elseif (($_GET['view'] ?? '') === 'security'):
+    $latest = [];
+    foreach ($mak0Modes as $m => $maxH) {
+        $f = $mak0Dir . '/latest-' . $m . '.json';
+        if (is_file($f)) { $j = json_decode((string) file_get_contents($f), true); if (is_array($j)) $latest[$m] = $j; }
+    }
+    $hist = is_file($mak0Dir . '/history.json') ? (json_decode((string) file_get_contents($mak0Dir . '/history.json'), true) ?: []) : [];
+    $ageH = fn($ts) => $ts ? (time() - strtotime($ts)) / 3600 : null;
+    $main = $latest['Weekly'] ?? null;
+    if (isset($latest['Daily']) && (!$main || strtotime($latest['Daily']['generated']) > strtotime($main['generated']))) $main = $latest['Daily'];
+    $sevRank = ['critical' => 0, 'high' => 1, 'medium' => 2, 'low' => 3, 'info' => 4];
+    $stRank = ['fail' => 0, 'error' => 1, 'warn' => 2, 'skip' => 3, 'pass' => 4]; ?>
+  <p><a href="./">&larr; All contacts</a></p>
+  <h2 style="font-size:1.4rem;margin-bottom:4px">Security and compliance (Mak-0)</h2>
+  <p class="muted">Results from Mak-0, the security bot that runs on the office PC: hourly site checks, scans on Mondays and Thursdays, and a full backup with legal checks on Sundays. It only reads the site; fixes are made by people.</p>
+  <?php if (!$latest): ?>
+    <div class="card"><p style="margin:0">No results yet. Mak-0 uploads its results here after each run.</p></div>
+  <?php else: ?>
+  <div class="tiles">
+    <?php foreach ($mak0Modes as $m => $maxH): $r = $latest[$m] ?? null; $a = $r ? $ageH($r['generated']) : null; $late = $a === null || $a > $maxH; ?>
+    <div class="tile" style="<?= $late ? 'border-color:#f59e0b' : '' ?>">
+      <strong style="font-size:1.25rem"><?= h($m) ?></strong>
+      <?php if ($r): $c = $r['counts']; ?>
+        <span><?= (int) $c['fail'] ?> fail &middot; <?= (int) $c['warn'] ?> warn &middot; <?= (int) $c['pass'] ?> pass</span><br>
+        <span class="muted"><?= h(date('D j M, H:i', strtotime($r['generated']))) ?> (<?= $a < 1 ? 'under an hour' : round($a) . ' h' ?> ago)</span><br>
+        <a href="?mak0report=<?= h($m) ?>" target="_blank" rel="noopener">Full report</a>
+        <?php if ($late): ?><br><span style="color:#b45309;font-weight:600">Overdue: is the office PC on?</span><?php endif; ?>
+      <?php else: ?><span class="muted">No run yet</span><?php endif; ?>
+    </div>
+    <?php endforeach; ?>
+  </div>
+  <?php if ($main):
+      $items = array_filter($main['findings'], fn($f) => $f['status'] !== 'pass');
+      usort($items, fn($a, $b) => [$stRank[$a['status']] ?? 9, $sevRank[$a['severity']] ?? 9] <=> [$stRank[$b['status']] ?? 9, $sevRank[$b['severity']] ?? 9]);
+      $passes = array_filter($main['findings'], fn($f) => $f['status'] === 'pass'); ?>
+  <h3 style="font-size:1.1rem">Needs attention (latest <?= h($main['mode']) ?> scan, <?= h(date('j M H:i', strtotime($main['generated']))) ?>)</h3>
+  <div class="table-wrap"><table style="min-width:0"><thead><tr><th>Status</th><th>Severity</th><th>Check</th><th>Finding</th><th>What to do</th></tr></thead><tbody>
+  <?php foreach ($items as $f): $cls = ['fail' => 'overdue', 'error' => 'overdue', 'warn' => '', 'skip' => 'lost'][$f['status']] ?? ''; ?>
+    <tr><td><span class="pill <?= $cls ?>"><?= h($f['status']) ?></span></td><td><?= h($f['severity']) ?></td><td><?= h($f['area'] . ' / ' . $f['check']) ?></td><td><?= h($f['message']) ?></td><td class="muted"><?= h($f['fix']) ?></td></tr>
+  <?php endforeach; if (!$items): ?><tr><td colspan="5">Nothing needs attention.</td></tr><?php endif; ?>
+  </tbody></table></div>
+  <details style="margin-top:12px"><summary><?= count($passes) ?> checks passed</summary>
+    <ul class="log" style="margin-top:8px"><?php foreach ($passes as $f): ?><li><strong><?= h($f['check']) ?>:</strong> <?= h($f['message']) ?></li><?php endforeach; ?></ul>
+  </details>
+  <?php endif; ?>
+  <h3 style="font-size:1.1rem;margin-top:24px">Recent runs</h3>
+  <div class="table-wrap"><table style="min-width:0"><thead><tr><th>When</th><th>Run</th><th>Fail</th><th>Warn</th><th>Errors</th><th>Seconds</th></tr></thead><tbody>
+  <?php foreach (array_slice(array_reverse($hist), 0, 25) as $r): ?>
+    <tr><td><?= h(date('D j M H:i', strtotime($r['ts']))) ?></td><td><?= h($r['mode']) ?></td><td><?= (int) $r['fail'] ?></td><td><?= (int) $r['warn'] ?></td><td><?= (int) $r['error'] ?></td><td><?= (int) $r['seconds'] ?></td></tr>
+  <?php endforeach; ?>
+  </tbody></table></div>
+  <p class="muted" style="margin-top:12px">Applied on 25 Nov 2026 from the first report: security headers, directory listing off, unused WordPress login/XML-RPC/readme/user-list blocked (.htaccess block JOCATE-HARDENING).</p>
+  <?php endif; ?>
 <?php elseif (($_GET['view'] ?? '') === 'analytics'):
     $days = in_array((int) ($_GET['days'] ?? 30), [7, 30, 90], true) ? (int) $_GET['days'] : 30;
     $a = jocate_analytics_summary($days);
