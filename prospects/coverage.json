@@ -1,23 +1,25 @@
 {
-  "last_run": "2026-11-20",
+  "last_run": "2026-11-27",
   "last_hotspots": [
-    "kericho-tea",
-    "limuru"
+    "kisumu-west",
+    "mombasa"
   ],
   "last_sectors": [
-    "tea",
-    "dairy",
     "sugar",
+    "distilling",
+    "edible-oil",
     "food"
   ],
   "per_hotspot": {
-    "nairobi": 5,
+    "nairobi": 4,
     "thika-ruiru": 6,
     "athi-river": 3,
     "nakuru-naivasha": 4,
     "central-tea-dairy": 3,
     "eldoret": 2,
     "kericho-tea": 4,
-    "limuru": 1
+    "limuru": 1,
+    "kisumu-west": 2,
+    "mombasa": 3
   }
 }

@@ -42,3 +42,10 @@ The agent appends one entry per run, newest at the bottom. Each entry covers wha
 - Observed: `reports/LATEST.md` still points to 2026-W46 on a Monday run; no newer report exists. Wrote findings/2026-W48.md as a short warning instead of overwriting the W46 findings.
 - Changed: nothing; rules stay at v1.0.0.
 - Next: check whether the server pushed a newer report; if it keeps lagging, the server cron/push is the suspect.
+
+## 2026-11-27 Prospecting (2026-W48)
+- Hotspots: kisumu-west, mombasa. Sectors: sugar, distilling, edible oil, food/beverage. Added 5 prospects (ACFC, Pwani Oil, Kibos Sugar, Coastal Bottlers, MeTL Mombasa plant), refreshed 10 (oldest five plus priority set). Pipeline now 32 active.
+- Worked: reading the primary tender PDF with pdftotext (ACFC) and company-website pages; a job advert as a boiler-fuel clue (Pwani Oil "solid fuels").
+- Wasted time: "<company> boiler" queries for Mombasa and Kisumu; Capital FM, NEMA fetches fail; Milly Fruits fell under 35 (no drying fuel data). Tender searches again only return expired notices. One run found no new fuel-switch news.
+- Insight: Mombasa scores are capped by distance (6 pts); sugar and distillery mills self-supply. Consider a self-supplied flag and a heat cap.
+- Next week: nairobi and thika-ruiru (rotation restarts); edible oil, chemicals, hospitals, packaging. Refresh KWAL, Timber Treatment, Crown Paints, Githunguri, Rivatex plus priority prospects. Verify fuels via ESIA/ESG reports.

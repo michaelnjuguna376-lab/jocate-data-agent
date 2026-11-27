@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-11-27",
   "prospects": [
     {
       "id": "del-monte-kenya",
@@ -75,10 +75,16 @@
           "url": "https://kenyanwallstreet.com/del-monte-kenya-goes-green-with-new-solar-installation-supporting-pineapple-operations",
           "source": "Kenyan Wall Street (search summary)",
           "date": "2026-07-26"
+        },
+        {
+          "claim": "60th-anniversary coverage (Thika, 8,000+ ha, IQF line); no boiler, biogas or energy news; staff protest over theft Nov 2026",
+          "url": "https://citizen.digital/article/del-monte-kenya-at-60-years-this-is-our-story-n393857",
+          "source": "Citizen Digital",
+          "date": "2026-11-13"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "unilever-kenya-nairobi",
@@ -131,10 +137,16 @@
           "url": "https://africasustainabilitymatters.com/unilever-invests-ksh70-million-in-nairobi-solar-project-as-factory-targets-lower-energy-costs-and-emissions/",
           "source": "Africa Sustainability Matters",
           "date": "2026-10"
+        },
+        {
+          "claim": "Re-checked 27 Nov: October 2026 coverage still describes hot-air generator switch to biomass as the next phase; no date, supplier or capacity published",
+          "url": "https://africasustainabilitymatters.com/unilever-invests-ksh70-million-in-nairobi-solar-project-as-factory-targets-lower-energy-costs-and-emissions/",
+          "source": "Africa Sustainability Matters",
+          "date": "2026-10-06"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "kapa-oil-refineries",
@@ -183,7 +195,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "kevian-kenya",
@@ -377,10 +389,16 @@
           "url": "https://www.businessquest.co.ke/?p=82318",
           "source": "Business Quest",
           "date": "2025"
+        },
+        {
+          "claim": "Ranked in the 2025 KAM Energy Awards for solar and biomass boiler projects; biomass boiler replaced diesel, cutting about 860,000 L/year",
+          "url": "https://businesstoday.co.ke/aga-khan-university-hospital-biomass-project-wins-national-energy-globe-award/",
+          "source": "Business Today Kenya",
+          "date": "2025 (month not stated)"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "gertrudes-childrens-hospital",
@@ -476,7 +494,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "kenya-meat-commission",
@@ -526,7 +544,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "menengai-oil-refineries",
@@ -575,7 +593,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "kenya-wine-agencies-kwal",
@@ -893,7 +911,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "meru-central-dairy-cooperative-union",
@@ -949,7 +967,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "new-kcc-kiganjo-eldoret",
@@ -1009,7 +1027,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-11-27"
     },
     {
       "id": "githunguri-dairy",
@@ -1433,6 +1451,258 @@
       ],
       "first_seen": "2026-11-20",
       "last_reviewed": "2026-11-20"
+    },
+    {
+      "id": "pwani-oil-products-mombasa",
+      "company": "Pwani Oil Products",
+      "sector": "edible-oil",
+      "tier": "A",
+      "hotspot": "mombasa",
+      "sites": [
+        {
+          "town": "Jomvu, Mombasa",
+          "county": "Mombasa"
+        },
+        {
+          "town": "Kikambala",
+          "county": "Kilifi"
+        }
+      ],
+      "website": "https://pwani.net",
+      "summary": "Edible oil, fats and laundry soap maker; Jomvu refinery processes over 620 t of oil a day and needs steady steam for refining and soap making.",
+      "current_fuel": "Solid-fuel boilers (2020 job advert asks to 'ensure availability of solid fuels'); fuel type not stated and not verified as current",
+      "signals": [
+        "expansion: two new soap finishing lines at Kikambala (undated report)",
+        "renewable energy: 66% of energy from renewables, 16% above 2025 target (Apr 2025)"
+      ],
+      "fit_score": 66,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 6,
+        "fossil": 5,
+        "scale": 15,
+        "signals": 10,
+        "access": 0
+      },
+      "band": "strong",
+      "confidence": "low",
+      "suggested_angle": "Already runs solid-fuel boilers and expanding, so a reliable seasoned-fuel supplier is relevant. Mombasa is a long haul (about 485 km), so lead with dense fuels (macadamia shells, briquettes) and buffer stock. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Verify current boiler fuel on sustainability disclosures; then request a fuel-supply conversation via the general enquiries page",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Jomvu, Mombasa factory refines over 620 t of oil a day; boiler role requires 'availability of solid fuels' and steam for the power plant",
+          "url": "https://www.myjobmag.co.ke/jobs/latest-recruitment-at-pwani-oil",
+          "source": "MyJobMag job advert (company recruitment)",
+          "date": "2020-03-31"
+        },
+        {
+          "claim": "66% of energy used across operations comes from renewable sources, mainly on-site solar; exceeded 2025 target by 16%",
+          "url": "https://metropoltv.co.ke/pwani-oil-surpasses-2025-green-targets-by-16-in-renewable-energy-use",
+          "source": "Metropol TV",
+          "date": "2025-04-25"
+        },
+        {
+          "claim": "Diversifying into home and personal care; Kikambala plant added two soap finishing lines to double soap output",
+          "url": "https://capitalfm.africa/pwani-oil-diversifies-into-home-personal-care-products/",
+          "source": "Capital FM (search summary; page blocked)",
+          "date": "undated (search summary, accessed 2026-11-27)"
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_reviewed": "2026-11-27"
+    },
+    {
+      "id": "agro-chemical-and-food-company-acfc",
+      "company": "Agro-Chemical and Food Company (ACFC)",
+      "sector": "brewing",
+      "tier": "A",
+      "hotspot": "kisumu-west",
+      "sites": [
+        {
+          "town": "Muhoroni",
+          "county": "Kisumu"
+        }
+      ],
+      "website": "https://acfc.co.ke",
+      "procurement_url": "https://acfc.co.ke",
+      "summary": "State-linked molasses distillery making spirits, baker's yeast and CO2 (18 million L/year alcohol capacity); distilling and yeast fermentation need steady process steam.",
+      "current_fuel": "Boiler partly fed by methane from distillery waste (2013); remaining boiler fuel not verified",
+      "signals": [
+        "expansion: open international RFP (29 Apr 2026) to design a 60,000 L/day fed-batch fermentation plant",
+        "public tender portal in use (tenders.go.ke, own website)"
+      ],
+      "fit_score": 68,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 20,
+        "fossil": 0,
+        "scale": 8,
+        "signals": 5,
+        "access": 5
+      },
+      "band": "strong",
+      "confidence": "medium",
+      "suggested_angle": "Plant is being expanded to 60,000 L/day, which will raise steam load; offer seasoned wood or residues as boiler top-up. See https://jocateorg.com/insights/supply-lines",
+      "next_step": "Verify boiler fuel (bagasse, wood or other); watch the ACFC tender page for fuel supply notices",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "ACFC invited proposals for a fed-batch molasses fermentation system for a 60,000 L/day alcohol distillery at Muhoroni, Kisumu County; closing 29 Apr 2026",
+          "url": "https://acfc.co.ke/wp-content/uploads/2026/04/Advert-Fed-batch-2026-final.pdf",
+          "source": "ACFC tender advert (primary)",
+          "date": "2026-04-07"
+        },
+        {
+          "claim": "Alcohol plant installed capacity 18 million L/year; products spirits, yeast, CO2",
+          "url": "https://acfc.co.ke/company-profile/",
+          "source": "Company website",
+          "date": "2024 (site copyright year)"
+        },
+        {
+          "claim": "Distillery waste methane is piped into the boiler to assist heating; uses 250 t molasses a day",
+          "url": "https://www.kenyaengineer.co.ke/?p=2656",
+          "source": "Kenya Engineer",
+          "date": "2013-10-27"
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_reviewed": "2026-11-27"
+    },
+    {
+      "id": "kibos-sugar-and-allied-industries",
+      "company": "Kibos Sugar and Allied Industries",
+      "sector": "sugar",
+      "tier": "A",
+      "hotspot": "kisumu-west",
+      "sites": [
+        {
+          "town": "Kibos",
+          "county": "Kisumu"
+        }
+      ],
+      "website": "https://www.kibossugar.co.ke",
+      "summary": "Sugar mill about 10 km east of Kisumu (480,000 t cane/year design); burns its own bagasse for cogeneration and plans a molasses distillery. Weak real-world buyer: self-supplied fuel.",
+      "current_fuel": "Bagasse cogeneration (100 t boiler commissioned Dec 2014; standby 37 t boiler); no external fuel purchase evidenced",
+      "signals": [
+        "planned distillery (Kibos Distillers) for ethanol from molasses, undated"
+      ],
+      "fit_score": 65,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 20,
+        "fossil": 0,
+        "scale": 15,
+        "signals": 0,
+        "access": 0
+      },
+      "band": "strong",
+      "confidence": "low",
+      "suggested_angle": "Only approach on a shortfall signal: off-season steam, bagasse shortage or distillery start-up. See https://jocateorg.com/insights/supply-lines",
+      "next_step": "Hold; check for bagasse shortage or distillery commissioning news before any approach",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Factory near Kisumu, commissioned 2007; bagasse fuels cogeneration; 100 t boiler commissioned 29 Dec 2014; planned distillery at 40,000 L/day per product",
+          "url": "https://www.kibossugar.co.ke/?p=2889",
+          "source": "Company website (undated page, accessed 2026-11-27; capacity figures conflict internally)",
+          "date": "2026-11-27"
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_reviewed": "2026-11-27"
+    },
+    {
+      "id": "metl-group-kenya-mombasa-soft-drinks",
+      "company": "MeTL Group (planned Mombasa soft-drinks plant)",
+      "sector": "food",
+      "tier": "A",
+      "hotspot": "mombasa",
+      "sites": [
+        {
+          "town": "Mombasa",
+          "county": "Mombasa"
+        }
+      ],
+      "website": "https://www.foodbusinessmea.com/billionaire-mohammed-dewji-to-invest-us50-4m-in-mombasa-soft-drinks-plant/",
+      "summary": "Tanzanian group planning a KSh6.5bn carbonated soft-drinks plant in Mombasa (Mo Cola, Mo Xtra, Mo Malto); bottling plants need steam for cleaning and syrup. Not yet built.",
+      "current_fuel": "Unverified: plant not built; no boiler plans disclosed",
+      "signals": [
+        "expansion: new KSh6.5bn Mombasa plant, groundbreaking possible within 12 months of May 2026"
+      ],
+      "fit_score": 49,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 6,
+        "fossil": 0,
+        "scale": 8,
+        "signals": 5,
+        "access": 0
+      },
+      "band": "watch",
+      "confidence": "low",
+      "suggested_angle": "Greenfield plant in design stage: the boiler fuel choice is open, so make the case for biomass at the design stage. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Monitor for groundbreaking and ESIA filing; verify boiler plans before any approach",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "MeTL Group plans a KSh6.5bn (US$50.4m) carbonated soft-drinks plant in Mombasa; land secured; at the drawing table, groundbreaking possibly within 12 months",
+          "url": "https://www.foodbusinessmea.com/billionaire-mohammed-dewji-to-invest-us50-4m-in-mombasa-soft-drinks-plant/",
+          "source": "Food Business MEA",
+          "date": "2026-05-15"
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_reviewed": "2026-11-27"
+    },
+    {
+      "id": "coastal-bottlers-mombasa",
+      "company": "Coastal Bottlers (Coca-Cola, Mombasa/Mtwapa)",
+      "sector": "food",
+      "tier": "A",
+      "hotspot": "mombasa",
+      "sites": [
+        {
+          "town": "Mombasa / Mtwapa",
+          "county": "Mombasa"
+        }
+      ],
+      "website": "https://www.camco.fm/coastal-bottlers-case-study",
+      "summary": "Coca-Cola bottler for the coast with a Mombasa-area plant and a canning line (30,000 cans/hour); bottling uses steam for washing and cleaning.",
+      "current_fuel": "Unverified: sector norm is steam for bottle washing and CIP; no boiler fuel published",
+      "signals": [
+        "energy efficiency drive: 400 kWp rooftop solar commissioned Oct 2022 (energy-cost focus)"
+      ],
+      "fit_score": 56,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 6,
+        "fossil": 0,
+        "scale": 15,
+        "signals": 5,
+        "access": 0
+      },
+      "band": "strong",
+      "confidence": "low",
+      "suggested_angle": "Already working on energy cost; ask about boiler fuel and peak-season cover. Long haul, so dense fuels. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Verify boiler fuel; check the Camco energy-efficiency phase 3 article",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "400 kWp rooftop solar at the Mombasa plant commissioned Oct 2022, cutting electricity cost over 25%; phase 1 Aug 2020",
+          "url": "https://www.camco.fm/coastal-bottlers-case-study",
+          "source": "Camco case study",
+          "date": "2022-10 (commissioning month; page undated)"
+        },
+        {
+          "claim": "Coastal Bottlers opened a KSh450m canning plant at Mtwapa, 30,000 cans/hour",
+          "url": "https://www.capitalfm.co.ke/business/2012/04/coastal-bottlers-open-sh450m-canning-plant",
+          "source": "Capital FM (search summary; page blocked)",
+          "date": "2012-04-01"
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_reviewed": "2026-11-27"
     }
   ]
 }
