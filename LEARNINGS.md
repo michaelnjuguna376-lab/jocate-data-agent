@@ -49,3 +49,8 @@ The agent appends one entry per run, newest at the bottom. Each entry covers wha
 - Wasted time: "<company> boiler" queries for Mombasa and Kisumu; Capital FM, NEMA fetches fail; Milly Fruits fell under 35 (no drying fuel data). Tender searches again only return expired notices. One run found no new fuel-switch news.
 - Insight: Mombasa scores are capped by distance (6 pts); sugar and distillery mills self-supply. Consider a self-supplied flag and a heat cap.
 - Next week: nairobi and thika-ruiru (rotation restarts); edible oil, chemicals, hospitals, packaging. Refresh KWAL, Timber Treatment, Crown Paints, Githunguri, Rivatex plus priority prospects. Verify fuels via ESIA/ESG reports.
+
+## 2026-11-30 (Data steward run, W49, no new report)
+- Observed: `reports/LATEST.md` still points to 2026-W46; no W47/W48/W49 report exists. Second consecutive Monday without a push. Wrote findings/2026-W49.md as a warning.
+- Changed: nothing; rules stay at v1.0.0.
+- Next: if a report is still missing, the server cron or its push credentials is the likely cause; a person must check. Once a report appears, run the full procedure and use that report's own week label.
