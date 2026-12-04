@@ -54,3 +54,10 @@ The agent appends one entry per run, newest at the bottom. Each entry covers wha
 - Observed: `reports/LATEST.md` still points to 2026-W46; no W47/W48/W49 report exists. Second consecutive Monday without a push. Wrote findings/2026-W49.md as a warning.
 - Changed: nothing; rules stay at v1.0.0.
 - Next: if a report is still missing, the server cron or its push credentials is the likely cause; a person must check. Once a report appears, run the full procedure and use that report's own week label.
+
+## 2026-12-04 Prospecting (2026-W49)
+- Hotspots: nairobi, thika-ruiru. Sectors: edible oil/soap, chemicals, hospitals, packaging, food. Added 5 prospects (L'Oréal East Africa, Kenafric, Orbit Chemical, Osho Chemical, Haco), refreshed 10 (oldest five plus priority set). Crown Paints rose to 75 on the Lukenya plant filing; Rivatex to 68. Pipeline now 37 active. First-Friday run: wrote drafts/market-update-2026-12.md.
+- Worked: award and certification stories (L'Oréal resource-efficiency, KWAL EDGE) as boiler or energy evidence; the Standard's Dandora steam-plant piece; Kenyans.co.ke and Citizen Digital for EPRA price and electricity-charge facts.
+- Wasted time: "<company> boiler" queries for Nairobi and Thika firms; KAM, Nation, Capital FM, JETRO and Fuzu fetches return 403; safetycentre.kam.co.ke does not resolve in this environment. Tender searches again return only expired notices.
+- Insight: most large Nairobi boiler users are clients, existing prospects or already on biomass, so new Nairobi finds are thin and low confidence. Steam-as-a-service plants (Dandora, Lean Energy) are the channel to watch.
+- Next week: nakuru-naivasha and athi-river; dairy, feed, packaging, chemicals. Refresh Moi Teaching Hospital, Chinga Tea, Kevian, Brookside, East African Paper Mills plus priority prospects. Verify fuel via ESIA/ESG reports.

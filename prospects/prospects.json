@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "prospects": [
     {
       "id": "del-monte-kenya",
@@ -81,10 +81,16 @@
           "url": "https://citizen.digital/article/del-monte-kenya-at-60-years-this-is-our-story-n393857",
           "source": "Citizen Digital",
           "date": "2026-11-13"
+        },
+        {
+          "claim": "Dec 2026 search: no boiler, CHP or fuel news found",
+          "url": "https://citizen.digital/article/del-monte-kenya-at-60-years-this-is-our-story-n393857",
+          "source": "The Star/Citizen (re-check)",
+          "date": "2026-11-13"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "unilever-kenya-nairobi",
@@ -494,7 +500,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "kenya-meat-commission",
@@ -646,10 +652,16 @@
           "url": "https://www.foodbusinessmea.com/kwal-becomes-kenyas-first-manufacturer-to-earn-edge-advanced-certification/",
           "source": "Food Business MEA",
           "date": "2026-08-26"
+        },
+        {
+          "claim": "700 kW rooftop solar completed 2025 (about 20% of annual electricity; plan to reach 1,500 kW); article names no boiler or thermal fuel",
+          "url": "https://www.foodbusinessmea.com/kwal-becomes-kenyas-first-manufacturer-to-earn-edge-advanced-certification/",
+          "source": "Food Business MEA",
+          "date": "2026-09-02"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "timber-treatment-international-dandora",
@@ -683,7 +695,7 @@
       "confidence": "medium",
       "suggested_angle": "Steam-as-a-service operator that must buy residues and wood reliably; a supply-side prospect. See https://jocateorg.com/insights/supply-lines",
       "next_step": "Find out what residues it buys and its procurement route (KDC page); offer a trial delivery",
-      "research_status": "new",
+      "research_status": "refreshed",
       "evidence": [
         {
           "claim": "Biomass steam plant commissioned in Dandora 2025-03-24, supplies steam to New KCC",
@@ -696,10 +708,16 @@
           "url": "https://standardmedia.co.ke/amp/business/article/2001514766/kdc-partners-with-private-firm-to-set-up-steam-plant",
           "source": "The Standard",
           "date": "2025-03"
+        },
+        {
+          "claim": "Re-checked: biomass steam plant in Dandora with KDC, commissioned 26 Mar 2025; names New KCC as a customer; no capacity, feedstock or 2026 update published",
+          "url": "https://standardmedia.co.ke/business/amp/real-estate/article/2001514766/kdc-partners-with-private-firm-to-set-up-steam-plant",
+          "source": "The Standard",
+          "date": "2025-03-27"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "kentegra-biotechnology",
@@ -816,23 +834,24 @@
       "summary": "Listed paint maker planning an emulsion binder factory at Lukenya, replacing 600-700 t/month of imported binder. Binder reactors usually need heat (unverified).",
       "current_fuel": "Unverified: no boiler or fuel disclosed in the ESIA coverage found",
       "signals": [
-        "expansion: ESIA filed Dec 2025 for binder plant",
+        "expansion: emulsion binder and plastic injection-moulding plant planned at Lukenya, Athi River (ESIA filed with NEMA)",
+        "solar 11.6% of electricity demand (2025 annual report)",
         "record H1 2026 profit"
       ],
-      "fit_score": 70,
+      "fit_score": 75,
       "score_breakdown": {
         "heat": 30,
         "distance": 20,
         "fossil": 5,
         "scale": 15,
-        "signals": 0,
+        "signals": 5,
         "access": 0
       },
-      "band": "strong",
+      "band": "priority",
       "confidence": "medium",
-      "suggested_angle": "Planned binder plant is a chance to specify biomass heat from day one. See https://jocateorg.com/insights/fuel-shock-2026",
+      "suggested_angle": "New binder plant means new reactor heat; offer a fuel-security and cost comparison. See https://jocateorg.com/insights/fuel-shock-2026",
       "next_step": "Read ESIA for heating system; check supplier page",
-      "research_status": "new",
+      "research_status": "refreshed",
       "evidence": [
         {
           "claim": "ESIA for emulsion paint binder factory at Lukenya (Dec 2025)",
@@ -851,10 +870,22 @@
           "url": "https://kenyanwallstreet.com/crown-paints-kenya-h1-2026",
           "source": "Kenyan Wall Street",
           "date": "2026-08-17"
+        },
+        {
+          "claim": "Planned Lukenya (Athi River) emulsion binder and injection-moulding plant, with proposed 100 kW hybrid and 2x400 kW solar PV; no boiler or thermal fuel stated (search summary of NEMA filing)",
+          "url": "https://nema.go.ke/wp-content/uploads/2026/03/ENVIS-00428-EIA-2439_GODOWNS-FOR-PROPOSED-EMULSION-PAINT-BINDER-FACTORY.pdf",
+          "source": "NEMA ESIA filing",
+          "date": "2026-03"
+        },
+        {
+          "claim": "2025 annual report: solar contribution 11.6% of electricity demand (up from 5.1% in 2024)",
+          "url": "https://www.sustainabilityreports.com/crown-paints-kenya/2025/annual-report-and-financial-statements",
+          "source": "Crown Paints 2025 annual report (search summary)",
+          "date": "2026-05"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "vbl-industries-kenya-nakuru",
@@ -911,7 +942,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "meru-central-dairy-cooperative-union",
@@ -964,10 +995,16 @@
           "url": "https://www.kenyanews.go.ke/?p=176953",
           "source": "Kenya News Agency (search summary)",
           "date": "undated"
+        },
+        {
+          "claim": "Processing reported at about 640,000 L/day in 2025-26 (up from about 406,000 in 2023); CEO named dairy-industry CEO of the Year 2026 (search summaries)",
+          "url": "https://citizen.digital/article/kenneth-gitonga-recognised-as-ceo-of-the-year-in-dairy-industry-awards-n381361",
+          "source": "Citizen Digital",
+          "date": "2026"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "new-kcc-kiganjo-eldoret",
@@ -990,7 +1027,8 @@
       "current_fuel": "Unverified: no boiler or fuel data found",
       "signals": [
         "expansion: Kiganjo factory modernised Aug 2023, further programme ongoing",
-        "state funding of Sh8bn over three years (Nation, Oct 2026 per search summary)"
+        "state funding of Sh8bn over three years (Nation, Oct 2026 per search summary)",
+        "Eldoret and Sotik factories leased to farmer-owned companies for 20 years (Nation; date not read) - check who now buys fuel at Eldoret"
       ],
       "fit_score": 75,
       "score_breakdown": {
@@ -1004,7 +1042,7 @@
       "band": "priority",
       "confidence": "medium",
       "suggested_angle": "Powder drying runs on steam all day; offer a fuel-security and cost comparison. See https://jocateorg.com/insights/fuel-shock-2026",
-      "next_step": "Find the procurement or supplier page; confirm boiler fuel per plant",
+      "next_step": "Confirm which plants New KCC still runs itself (Kiganjo) and their boiler fuel; Eldoret buyer may now be a farmer company",
       "research_status": "refreshed",
       "evidence": [
         {
@@ -1024,10 +1062,22 @@
           "url": "https://www.nation.africa/kenya/news/politics/ruto-s-dairy-promise-sh65-milk-and-farmer-owned-new-kcc-5637000",
           "source": "Nation",
           "date": "2026-10"
+        },
+        {
+          "claim": "New KCC surrenders Eldoret and Sotik factories to dairy farmers in 20-year lease deals (search summary, page returned 403)",
+          "url": "https://nation.africa/kenya/counties/uasin-gishu/new-kcc-surrenders-eldoret-sotik-factories-to-dairy-farmers-in-20-year-lease-deals-5675328",
+          "source": "Nation",
+          "date": "undated"
+        },
+        {
+          "claim": "Dandora biomass steam plant lists New KCC as a steam customer, so some New KCC steam may already be biomass",
+          "url": "https://standardmedia.co.ke/business/amp/real-estate/article/2001514766/kdc-partners-with-private-firm-to-set-up-steam-plant",
+          "source": "The Standard",
+          "date": "2025-03-27"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "githunguri-dairy",
@@ -1044,7 +1094,9 @@
       "website": "",
       "summary": "Third-largest dairy processor in Kenya by one report; Fresha milk, UHT plant (7,200 L/h), yoghurt, butter and exports; pasteurising and UHT need steam.",
       "current_fuel": "Unverified: no boiler data found",
-      "signals": [],
+      "signals": [
+        "turnover up about KSh1bn to US$88.4M in latest FY (Oct 2026), despite drought"
+      ],
       "fit_score": 70,
       "score_breakdown": {
         "heat": 30,
@@ -1058,7 +1110,7 @@
       "confidence": "low",
       "suggested_angle": "Short haul from the Central belt; open by asking about boiler fuel. See https://jocateorg.com/insights/supply-lines",
       "next_step": "Verify current capacity and boiler fuel from a recent source before approaching",
-      "research_status": "new",
+      "research_status": "refreshed",
       "evidence": [
         {
           "claim": "UHT plant 7,200 L/h (Sh135m); daily processing grew from 5,000 to 200,000 L; target 300,000 L (article 2011, updated 2020)",
@@ -1071,10 +1123,16 @@
           "url": "https://www.foodbusinessmea.com/?p=2107879",
           "source": "Food Business MEA",
           "date": "undated"
+        },
+        {
+          "claim": "Turnover US$88.4M in latest financial year, up about KSh1bn; no boiler or energy data",
+          "url": "https://dairybusinessmea.com/2026/10/12/githunguri-dairy-reports-us88-4m-in-fy-2026/",
+          "source": "Dairy Business MEA",
+          "date": "2026-10-12"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "rivatex-east-africa-eldoret",
@@ -1091,21 +1149,23 @@
       "website": "",
       "summary": "Eldoret textile mill modernised with about Sh5bn (2019), capacity 40 t of cotton a day; textile finishing normally needs process steam. Ownership change reported but not confirmed.",
       "current_fuel": "Unverified: no boiler data found",
-      "signals": [],
-      "fit_score": 63,
+      "signals": [
+        "new operator: 21-year lease to Arise Integrated Industrial Platforms (Oct 2025); three-year modernisation and capacity expansion planned"
+      ],
+      "fit_score": 68,
       "score_breakdown": {
         "heat": 30,
         "distance": 20,
         "fossil": 5,
         "scale": 8,
-        "signals": 0,
+        "signals": 5,
         "access": 0
       },
       "band": "strong",
       "confidence": "low",
       "suggested_angle": "In the Uasin Gishu plantation belt, so a short haul; open by asking about steam and fuel. See https://jocateorg.com/insights/supply-lines",
-      "next_step": "Confirm current owner (a search summary says a 21-year lease to a private investor) and whether the plant is running at scale",
-      "research_status": "new",
+      "next_step": "Confirm boiler fuel and whether the new operator runs its own procurement",
+      "research_status": "refreshed",
       "evidence": [
         {
           "claim": "Sh5bn upgrade; plant can handle 40 t cotton a day; Moi University operating it (2019)",
@@ -1118,10 +1178,16 @@
           "url": "https://kenyanwallstreet.com/donors-govt-of-india-to-invest-over-kes-4-billion-in-rift-valley-textile",
           "source": "Kenyan Wall Street",
           "date": "undated"
+        },
+        {
+          "claim": "Government leased Rivatex to Arise IIP (handover Oct 2025); new operator plans three years of modernisation and expansion (search summary, page not opened)",
+          "url": "https://www.the-star.co.ke/counties/rift-valley/2025-10-11-state-denies-rivatex-sale-as-new-investor-takes-over-firm-in-lease-deal",
+          "source": "The Star",
+          "date": "2025-10-11"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-12-04"
     },
     {
       "id": "moi-teaching-referral-hospital-eldoret",
@@ -1703,6 +1769,244 @@
       ],
       "first_seen": "2026-11-27",
       "last_reviewed": "2026-11-27"
+    },
+    {
+      "id": "loreal-east-africa-nairobi",
+      "company": "L'Oréal East Africa (Mombasa Road factory)",
+      "sector": "other",
+      "tier": "B",
+      "hotspot": "nairobi",
+      "sites": [
+        {
+          "town": "Nairobi (Mombasa Road)",
+          "county": "Nairobi"
+        }
+      ],
+      "website": "",
+      "summary": "L'Oréal Group's only East African factory, supplying six countries; it already runs a biomass boiler, so it is a supply-side prospect for fuel rather than a switcher.",
+      "current_fuel": "Biomass boiler already in use (Citizen Digital, Oct 2026); feedstock and supplier not published",
+      "signals": [
+        "resource-efficiency award, 15 Oct 2026 (energy, water, emissions down while output rose)",
+        "biomass boiler plus solar PV and biodiesel generator"
+      ],
+      "fit_score": 48,
+      "score_breakdown": {
+        "heat": 15,
+        "distance": 20,
+        "fossil": 0,
+        "scale": 8,
+        "signals": 5,
+        "access": 0
+      },
+      "band": "watch",
+      "confidence": "medium",
+      "suggested_angle": "Existing biomass user with a public efficiency record; a reliable, dry, sized fuel supply protects its efficiency gains. See https://jocateorg.com/insights/supply-lines",
+      "next_step": "Find out the boiler feedstock and whether supply is contracted; suggest a seasoned-wood or residue trial",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Factory on Mombasa Road, Nairobi; uses a combination of biomass boiler, biodiesel generator, solar PV and grid power; sole L'Oréal factory in East Africa",
+          "url": "https://citizen.digital/article/headline-options1-loral-east-africa-wins-top-resource-efficiency-award-in-kenya2-lor-n392180",
+          "source": "Citizen Digital",
+          "date": "2026-10-15"
+        }
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04"
+    },
+    {
+      "id": "kenafric-industries-nairobi",
+      "company": "Kenafric Industries",
+      "sector": "food",
+      "tier": "A",
+      "hotspot": "nairobi",
+      "sites": [
+        {
+          "town": "Nairobi (Industrial Area, per KAM directory listing, not opened)",
+          "county": "Nairobi"
+        }
+      ],
+      "website": "",
+      "summary": "Large Kenyan confectionery maker (bubble gum and candy) with about 1,800 staff and sales in 22 countries; confectionery cooking and sugar processing normally need steam.",
+      "current_fuel": "Unverified: sector norm is oil- or wood-fired steam; no boiler data found",
+      "signals": [
+        "energy-management programme and Energy Savings Award (older reports, about 2014-2015; electricity focus)"
+      ],
+      "fit_score": 70,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 20,
+        "fossil": 5,
+        "scale": 15,
+        "signals": 0,
+        "access": 0
+      },
+      "band": "strong",
+      "confidence": "low",
+      "suggested_angle": "Sizeable steam user with a record of energy-saving; thermal fuel cost is the next lever. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Verify plant location and boiler fuel (KAM energy award entries, company site) before approaching",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Confectionery maker, about 1,800 employees, trades in 22 countries (profile; no plant location or boiler stated)",
+          "url": "https://www.howwemadeitinafrica.com/p/kenafric-building-a-pan-african-consumer-goods-company",
+          "source": "How We Made It In Africa",
+          "date": "2015-12-15"
+        },
+        {
+          "claim": "Energy management programme cut electricity use 20% (search summary of CDKN note; PDF not readable in this run)",
+          "url": "https://cdkn.org/wp-content/uploads/2015/04/Kenafric-Industries.pdf",
+          "source": "CDKN briefing note",
+          "date": "2015-04"
+        }
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04"
+    },
+    {
+      "id": "orbit-chemical-industries-nairobi",
+      "company": "Orbit Chemical Industries (Orbit Products Africa)",
+      "sector": "chemicals",
+      "tier": "A",
+      "hotspot": "nairobi",
+      "sites": [
+        {
+          "town": "Nairobi",
+          "county": "Nairobi"
+        }
+      ],
+      "website": "",
+      "summary": "Nairobi maker of detergents, soaps, bleach and sulphonation products, also contract-making for larger brands; soap and detergent processing normally uses steam.",
+      "current_fuel": "Unverified: sector norm is oil-fired steam; no boiler data found",
+      "signals": [],
+      "fit_score": 63,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 20,
+        "fossil": 5,
+        "scale": 8,
+        "signals": 0,
+        "access": 0
+      },
+      "band": "strong",
+      "confidence": "low",
+      "suggested_angle": "Soap and detergent plants are the sector Jocate already serves best; offer a fuel comparison. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Verify exact site and boiler fuel; JETRO survey and company site need reading directly",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Nairobi firm; divisions include powdered detergents, soap, liquid detergents, sulphonating plant (search summary of directory and JETRO survey; source PDF returned 403)",
+          "url": "https://www.fuzu.com/company/orbit-chemical-industries-ltd",
+          "source": "Fuzu company profile",
+          "date": "undated"
+        },
+        {
+          "claim": "JETRO survey describes Orbit as a local firm able to make products for large brands under contract (search summary; not opened)",
+          "url": "https://www.Jetro.go.jp/ext_images/theme/bop/precedents/pdf/companysurvey_20141125_ke.pdf",
+          "source": "JETRO company survey",
+          "date": "2014-11-25"
+        }
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04"
+    },
+    {
+      "id": "osho-chemical-industries-nairobi",
+      "company": "Osho Chemical Industries",
+      "sector": "chemicals",
+      "tier": "B",
+      "hotspot": "nairobi",
+      "sites": [
+        {
+          "town": "Nairobi (Industrial Area)",
+          "county": "Nairobi"
+        }
+      ],
+      "website": "",
+      "summary": "Nairobi crop-protection and animal-health manufacturer with regional operations; formulation plants can use process heat, but steam use is unconfirmed.",
+      "current_fuel": "Unverified: no boiler or fuel data found",
+      "signals": [
+        "named runner-up for water efficiency at the 2025 KAM energy awards (search summary)"
+      ],
+      "fit_score": 43,
+      "score_breakdown": {
+        "heat": 15,
+        "distance": 20,
+        "fossil": 0,
+        "scale": 8,
+        "signals": 0,
+        "access": 0
+      },
+      "band": "watch",
+      "confidence": "low",
+      "suggested_angle": "Sector fit is unproven; verify steam use before any approach. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Check KAM award entry and company site for energy or boiler detail",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Founder-led agrochemical group based in Industrial Area, Nairobi (profile; paywalled body; no energy details)",
+          "url": "https://www.standardmedia.co.ke/counties/article/2001478031/osho-chemicals-multinational-chemical-giant-that-took-30-years-to-build",
+          "source": "The Standard",
+          "date": "2023-07-26"
+        },
+        {
+          "claim": "Listed as runner-up in the water-efficiency category, 2025 KAM energy awards (search summary)",
+          "url": "https://hapakenya.com/2025/05/31/tata-chemicals-magadi-named-overall-winner-at-the-2025-energy-management-awards",
+          "source": "HapaKenya",
+          "date": "2025-05-31"
+        }
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04"
+    },
+    {
+      "id": "haco-industries-nairobi",
+      "company": "Haco Industries (Haco Tiger Brands)",
+      "sector": "food",
+      "tier": "B",
+      "hotspot": "nairobi",
+      "sites": [
+        {
+          "town": "Nairobi (Kasarani)",
+          "county": "Nairobi"
+        }
+      ],
+      "website": "",
+      "summary": "Nairobi food and personal-care maker with a bread, rice and cereal plant; baking and packing heat use is moderate and its fuel is unknown.",
+      "current_fuel": "Unverified: no boiler or fuel data found",
+      "signals": [
+        "rooftop solar at Kasarani facility (2021; energy-cost action)"
+      ],
+      "fit_score": 43,
+      "score_breakdown": {
+        "heat": 15,
+        "distance": 20,
+        "fossil": 0,
+        "scale": 8,
+        "signals": 0,
+        "access": 0
+      },
+      "band": "watch",
+      "confidence": "low",
+      "suggested_angle": "Moderate heat user; watch for plant growth before approaching. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Low priority: verify boiler fuel and current operations (evidence is 2011 and 2021)",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Food processing plant in Nairobi for bread and rice, Sh1bn budget (2011)",
+          "url": "https://www.businessdailyafrica.com/bd/corporate/industry/haco-sets-up-food-processing-plant-to-grow-revenue-1982080",
+          "source": "Business Daily",
+          "date": "2011-04-10"
+        },
+        {
+          "claim": "Part of its Kasarani, Nairobi facility runs on solar PV (search summary)",
+          "url": "https://techweez.com/2021/12/02/haco-industries-solar-power-kasarani/",
+          "source": "Techweez",
+          "date": "2021-12-02"
+        }
+      ],
+      "first_seen": "2026-12-04",
+      "last_reviewed": "2026-12-04"
     }
   ]
 }

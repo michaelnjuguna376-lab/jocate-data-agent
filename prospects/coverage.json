@@ -1,17 +1,18 @@
 {
-  "last_run": "2026-11-27",
+  "last_run": "2026-12-04",
   "last_hotspots": [
-    "kisumu-west",
-    "mombasa"
+    "nairobi",
+    "thika-ruiru"
   ],
   "last_sectors": [
-    "sugar",
-    "distilling",
     "edible-oil",
+    "chemicals",
+    "hospital",
+    "paper-packaging",
     "food"
   ],
   "per_hotspot": {
-    "nairobi": 4,
+    "nairobi": 9,
     "thika-ruiru": 6,
     "athi-river": 3,
     "nakuru-naivasha": 4,
