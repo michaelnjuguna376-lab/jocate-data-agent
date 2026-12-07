@@ -61,3 +61,8 @@ The agent appends one entry per run, newest at the bottom. Each entry covers wha
 - Wasted time: "<company> boiler" queries for Nairobi and Thika firms; KAM, Nation, Capital FM, JETRO and Fuzu fetches return 403; safetycentre.kam.co.ke does not resolve in this environment. Tender searches again return only expired notices.
 - Insight: most large Nairobi boiler users are clients, existing prospects or already on biomass, so new Nairobi finds are thin and low confidence. Steam-as-a-service plants (Dandora, Lean Energy) are the channel to watch.
 - Next week: nakuru-naivasha and athi-river; dairy, feed, packaging, chemicals. Refresh Moi Teaching Hospital, Chinga Tea, Kevian, Brookside, East African Paper Mills plus priority prospects. Verify fuel via ESIA/ESG reports.
+
+## 2026-12-07 (Data steward run, W50, no new report)
+- Observed: `reports/LATEST.md` still points to 2026-W46; no W47-W50 report exists. Third consecutive Monday without a push. Wrote findings/2026-W50.md as an "Action needed" warning.
+- Changed: nothing; rules stay at v1.0.0.
+- Next: a person must check the server cron and push credentials. Once a report appears, run the full procedure with that report's week label.
