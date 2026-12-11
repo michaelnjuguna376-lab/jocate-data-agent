@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "prospects": [
     {
       "id": "del-monte-kenya",
@@ -90,7 +90,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-12-04"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "unilever-kenya-nairobi",
@@ -245,7 +245,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "brookside-dairy",
@@ -303,7 +303,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "east-african-paper-mills",
@@ -343,7 +343,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-20"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "aga-khan-university-hospital-nairobi",
@@ -500,7 +500,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-12-04"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "kenya-meat-commission",
@@ -885,7 +885,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-12-04"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "vbl-industries-kenya-nakuru",
@@ -942,7 +942,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-12-04"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "meru-central-dairy-cooperative-union",
@@ -1004,7 +1004,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-12-04"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "new-kcc-kiganjo-eldoret",
@@ -1077,7 +1077,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-12-04"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "githunguri-dairy",
@@ -1220,7 +1220,7 @@
       "confidence": "low",
       "suggested_angle": "Peer hospital Aga Khan Nairobi cut 860,000 L of diesel a year with biomass. See https://jocateorg.com/insights/fuel-shock-2026",
       "next_step": "Find the facilities or engineering tender page and the boiler fuel",
-      "research_status": "new",
+      "research_status": "refreshed",
       "evidence": [
         {
           "claim": "MTRH publishes tender notices (supplier access route)",
@@ -1236,7 +1236,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "chinga-tea-factory-nyeri",
@@ -1271,7 +1271,7 @@
       "confidence": "low",
       "suggested_angle": "Reliable seasoned supply and co-firing with briquettes. See https://jocateorg.com/insights/supply-lines",
       "next_step": "Check KTDA tender pages for wood-fuel supply and confirm current boiler fuel",
-      "research_status": "new",
+      "research_status": "refreshed",
       "evidence": [
         {
           "claim": "Worker feeds wood into Chinga Tea Factory boiler; factories seeking to sell woodlots",
@@ -1287,7 +1287,7 @@
         }
       ],
       "first_seen": "2026-11-16",
-      "last_reviewed": "2026-11-16"
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "browns-plantations-kenya",
@@ -2007,6 +2007,148 @@
       ],
       "first_seen": "2026-12-04",
       "last_reviewed": "2026-12-04"
+    },
+    {
+      "id": "elgon-kenya-fertilizer-athi-river",
+      "company": "Elgon Kenya Ltd (proposed fertilizer plant)",
+      "sector": "chemicals",
+      "tier": "A",
+      "hotspot": "athi-river",
+      "sites": [
+        {
+          "town": "Mavoko (Ngelani Village, near Athi River)",
+          "county": "Machakos"
+        }
+      ],
+      "summary": "Agri-inputs supplier proposing a 10-acre steam-granulated DAP and NPK fertilizer plant at Mavoko; granulation needs drying heat and the plant will have boilers.",
+      "current_fuel": "Coal planned for drying granules (NEMA ESIA, Jan 2026); HFO considered and rejected as too costly; boilers named as an emission source; fuel for the boilers not stated",
+      "signals": [
+        "expansion: new plant proposed (ESIA Jan 2026, study Sep-Dec 2025)",
+        "over 200 direct jobs expected",
+        "coal is the planned dryer fuel, so a biomass substitution case exists"
+      ],
+      "fit_score": 73,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 20,
+        "fossil": 10,
+        "scale": 8,
+        "signals": 5,
+        "access": 0
+      },
+      "band": "strong",
+      "confidence": "medium",
+      "suggested_angle": "Project is still at the approval stage, so the fuel decision may not be final. Ask about dryer and boiler fuel before commissioning and offer a seasoned-wood or residue blend as a coal alternative. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Check whether NEMA has licensed the plant and whether construction has started; then request a boiler and dryer fuel meeting",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "ESIA for a proposed steam granulated fertilizer plant (compound DAP and NPK) by Elgon Kenya Ltd on LR 24605/12, Ngelani Village, Mavoko, Machakos County; over 200 direct jobs; boilers and dryers named as emission sources",
+          "url": "https://nema.go.ke/wp-content/uploads/2026/06/Elgon-Kenya-Limited_Fertilizer-Plant-Machakos-County.pdf",
+          "source": "NEMA ESIA report (proponent Elgon Kenya Ltd), January 2026",
+          "date": "2026-01-01"
+        },
+        {
+          "claim": "Section 4.7 'Alternative Energy': coal will fuel the granule dryers; heavy fuel oil considered but judged too costly",
+          "url": "https://nema.go.ke/wp-content/uploads/2026/06/Elgon-Kenya-Limited_Fertilizer-Plant-Machakos-County.pdf",
+          "source": "NEMA ESIA report, section 4.7",
+          "date": "2026-01-01"
+        }
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11"
+    },
+    {
+      "id": "capwell-industries-mwea-rice",
+      "company": "Capwell Industries Limited (Mwea rice factory)",
+      "sector": "food",
+      "tier": "A",
+      "hotspot": "central-tea-dairy",
+      "sites": [
+        {
+          "town": "Mwea",
+          "county": "Kirinyaga"
+        }
+      ],
+      "summary": "Food manufacturer (maize flour, rice and other foods) that commissioned a 5 t/h rice factory at Mwea using steam processing and parboiling; parboiling needs continuous steam.",
+      "current_fuel": "Unverified: steam and parboiling confirmed, boiler fuel not stated",
+      "signals": [
+        "expansion: new Mwea rice factory commissioned (Nov 2026)",
+        "steam parboiling is a continuous heat load"
+      ],
+      "fit_score": 68,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 20,
+        "fossil": 5,
+        "scale": 8,
+        "signals": 5,
+        "access": 0
+      },
+      "band": "strong",
+      "confidence": "medium",
+      "suggested_angle": "New plant, so fuel supply contracts may still be open. Open by asking what fuel the parboiling boiler uses and how it is secured in the rains. Rice husk is a possible local co-fuel; Jocate's seasoned wood is the dry backup. See https://jocateorg.com/insights/supply-lines",
+      "next_step": "Verify boiler fuel; request a boiler review meeting",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Capwell Industries commissioned a Mwea (Kirinyaga) rice factory with 5 tonnes/hour milling capacity using steam processing and parboiling; boiler fuel not stated",
+          "url": "https://millingmea.com/?p=2042817",
+          "source": "Milling and Grain / Milling MEA",
+          "date": "2026-11-28"
+        }
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11"
+    },
+    {
+      "id": "mars-wrigley-kenya-athi-river",
+      "company": "Mars Wrigley Kenya",
+      "sector": "food",
+      "tier": "A",
+      "hotspot": "athi-river",
+      "sites": [
+        {
+          "town": "Athi River",
+          "county": "Machakos"
+        }
+      ],
+      "summary": "Confectionery maker; its Athi River plant is Africa's only sugar-free gum site and is expanding under a KSh 4.3bn (US$33m) three-year investment, 55% of sales exported.",
+      "current_fuel": "Unverified: no boiler or fuel data found; confectionery and gum production normally use process heat",
+      "signals": [
+        "expansion: new sugar-free gum line opened Nov 2025; further US$33m over three years",
+        "investment earmarked for 'sustainability initiatives' (no energy target stated)"
+      ],
+      "fit_score": 75,
+      "score_breakdown": {
+        "heat": 30,
+        "distance": 20,
+        "fossil": 5,
+        "scale": 15,
+        "signals": 5,
+        "access": 0
+      },
+      "band": "priority",
+      "confidence": "medium",
+      "suggested_angle": "Large multinational with a growing plant and a stated sustainability budget; open by asking about site heat sources and security of supply. Score rests on the sector norm for heat; hold back until boiler fuel is verified. See https://jocateorg.com/insights/fuel-shock-2026",
+      "next_step": "Verify boiler fuel (ESG or site sustainability reports) before approaching",
+      "research_status": "new",
+      "evidence": [
+        {
+          "claim": "Mars Wrigley opened a sugar-free gum line at its Athi River plant and plans to invest KSh 4.3bn over three years",
+          "url": "https://www.standardmedia.co.ke/sports/amp/enterprise/2001535047/us-based-firm-opens-local-production-line-as-it-plans-to-invest-sh43b-over-three-years",
+          "source": "The Standard",
+          "date": "2025-11-26"
+        },
+        {
+          "claim": "Gum is 90% of Athi River output; exports 55% of sales; over US$70m invested and a further US$33m planned for equipment, lines, packaging, automation and sustainability initiatives",
+          "url": "https://allafrica.com/stories/202603050278.html",
+          "source": "AllAfrica (Capital FM)",
+          "date": "2026-03-05"
+        }
+      ],
+      "first_seen": "2026-12-11",
+      "last_reviewed": "2026-12-11"
     }
   ]
 }

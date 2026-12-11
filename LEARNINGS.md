@@ -66,3 +66,10 @@ The agent appends one entry per run, newest at the bottom. Each entry covers wha
 - Observed: `reports/LATEST.md` still points to 2026-W46; no W47-W50 report exists. Third consecutive Monday without a push. Wrote findings/2026-W50.md as an "Action needed" warning.
 - Changed: nothing; rules stay at v1.0.0.
 - Next: a person must check the server cron and push credentials. Once a report appears, run the full procedure with that report's week label.
+
+## 2026-12-11 Prospecting (2026-W50)
+- Hotspots: nakuru-naivasha, athi-river. Sectors: chemicals, food, feed, dairy, packaging. Added only 3 prospects (Mars Wrigley Kenya, Elgon Kenya fertilizer plant, Capwell Mwea rice factory), below the 5 target; refreshed 11 (oldest five plus priority set). Pipeline now 40 active. Not the first Friday of the month, so no article draft.
+- Worked: NEMA ESIA PDFs (saved from fetch, read with pdftotext) gave a primary fuel statement for Elgon (coal dryers, HFO rejected); AllAfrica reposts of Capital FM stories when Capital FM returns 403.
+- Wasted time: "<town> factory boiler" queries for Nakuru and Athi River returned known firms; Standard articles are paywalled with no dates; NEMA old-folder PDFs block fetches. Tender searches returned only expired notices again.
+- Insight: new Athi River/Mavoko demand is new-build plants where fuel is decided early; ESIA filings are a lead indicator. Coal is not in the rubric's fossil list.
+- Next week: central-tea-dairy and eldoret; refresh Kentegra, Crystal Chillers, Browns Plantations, Nandi Creameries, Proctor & Allan plus priority. Search NEMA 2026 filings for those towns.

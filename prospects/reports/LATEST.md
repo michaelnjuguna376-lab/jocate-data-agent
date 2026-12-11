@@ -1,1 +1,1 @@
-Latest report: [2026-W49](2026-W49.md)
+Latest report: [2026-W50](2026-W50.md)
