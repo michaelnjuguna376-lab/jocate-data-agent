@@ -73,3 +73,8 @@ The agent appends one entry per run, newest at the bottom. Each entry covers wha
 - Wasted time: "<town> factory boiler" queries for Nakuru and Athi River returned known firms; Standard articles are paywalled with no dates; NEMA old-folder PDFs block fetches. Tender searches returned only expired notices again.
 - Insight: new Athi River/Mavoko demand is new-build plants where fuel is decided early; ESIA filings are a lead indicator. Coal is not in the rubric's fossil list.
 - Next week: central-tea-dairy and eldoret; refresh Kentegra, Crystal Chillers, Browns Plantations, Nandi Creameries, Proctor & Allan plus priority. Search NEMA 2026 filings for those towns.
+
+## 2026-12-14 (Data steward run, W51, no new report)
+- Observed: `reports/LATEST.md` still points to 2026-W46; no W47-W51 report exists. Fourth consecutive Monday without a push. Wrote findings/2026-W51.md as an "Action needed" warning.
+- Changed: nothing; rules stay at v1.0.0.
+- Next: a person must check the server cron and push credentials. Once a report appears, run the full procedure with that report's week label.
